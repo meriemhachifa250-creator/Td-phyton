@@ -1,2 +1,2 @@
-# Td-phyton
+print("good time")# Td-phyton
 good job
